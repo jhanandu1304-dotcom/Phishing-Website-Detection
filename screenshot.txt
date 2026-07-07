@@ -1,7 +1,0 @@
-c:\Users\Admin\Pictures\Screenshots\home.png
-c:\Users\Admin\Pictures\Screenshots\upload1.png
-c:\Users\Admin\Pictures\Screenshots\upload and load.png
-c:\Users\Admin\Pictures\Screenshots\prediction.png
-c:\Users\Admin\Pictures\Screenshots\download interface.png
-c:\Users\Admin\Pictures\Screenshots\shap summary plot.png
-c:\Users\Admin\Pictures\Screenshots\shap feature importance.png
